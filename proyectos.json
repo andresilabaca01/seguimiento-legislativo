@@ -1,6 +1,6 @@
 {
-  "version": "2027-01-01-1501-abif-v8.4",
-  "generado": "2027-01-01T15:01:32-04:00",
+  "version": "2027-01-01-1822-abif-v8.4",
+  "generado": "2027-01-01T18:22:36-04:00",
   "total": 98,
   "candidatos": [
     {
@@ -1125,18 +1125,32 @@
           "organo": "Cámara de Diputados"
         },
         {
-          "f": "2026-07-20",
-          "t": "el Presidente de la República, que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, boletín N° 18286-03, con urgencia calificada de “simple”, en primer trámite constitucional y primero reglamentario.Se escuchó la exposición de las siguientes entidades: El profesor de Derecho Informático de la Universidad Católica de Valparaíso, señor Renato Jijena",
+          "f": "2026-07-21",
+          "t": "Continuar la discusión general del proyecto de ley, originado en mensaje de S. E. el Presidente de la República, que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, boletín N° 18286-03, con urgencia calificada de “simple”, en primer trámite constitucional y primero reglamentario. Se encuentran invitados a exponer sobre dicha iniciativa legal:",
           "organo": "Cámara de Diputados",
-          "fuente": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-29",
-          "tipo": "resultado"
+          "fuente": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-30",
+          "tipo": "citacion"
         },
         {
-          "f": "2026-08-04",
-          "t": "Continuar la discusión general del proyecto de ley, originado en mensaje de S. E. el Presidente de la República, que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, boletín N° 18286-03, con urgencia calificada de “simple”, en primer trámite constitucional y primero reglamentario. Se votó en general por unanimidad el proyecto de ley",
+          "f": "2026-09-01",
+          "t": "Comenzar la discusión y votación particular del proyecto de ley, originado en mensaje de S. E. el Presidente de la República, que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, boletín N° 18286-03, con urgencia calificada de “simple”, en primer trámite constitucional y primero reglamentario",
           "organo": "Cámara de Diputados",
-          "fuente": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-32",
-          "tipo": "resultado"
+          "fuente": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-36",
+          "tipo": "citacion"
+        },
+        {
+          "f": "2026-09-08",
+          "t": "continuar la discusión y votación particular del proyecto de ley, originado en mensaje de S. E. el Presidente de la República, que modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, boletín N° 18286-03, con urgencia calificada de “simple”, en primer trámite constitucional y primero reglamentario",
+          "organo": "Cámara de Diputados",
+          "fuente": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-37",
+          "tipo": "citacion"
+        },
+        {
+          "f": "2026-10-27",
+          "t": "Con el objeto de iniciar la discusión del proyecto de ley, originado en mensaje, en primer trámite constitucional y primero reglamentario, que modifica la ley N°19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados, Boletín N°18286-03, con urgencia calificada de Suma. Ministro de Hacienda, señor Jorge Quiroz Castro",
+          "organo": "Cámara de Diputados",
+          "fuente": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-44",
+          "tipo": "citacion"
         },
         {
           "f": "2026-11-24",
@@ -4727,20 +4741,6 @@
           "fuente": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
         },
         {
-          "f": "2026-08-04",
-          "t": "Recibir las respuestas por parte del Ministro de Hacienda, señor Jorge Quiroz, a las preguntas formuladas en la sesión especial de hoy, respecto del proyecto de ley que Extiende vigencia y aumenta cobertura de la ley N° 21.748 y modifica normas que indica, boletín N°18524-05, con urgencia calificada de discusión inmediata. A su término se procederá a la votación de la iniciativa. El Ministro de Hacienda, señor Jorge Quiroz, junto al asesor legislativo de la Cartera, señor Nicolás Mera, respondió a las consultas formuladas durante la sesión especial, en el marco del estudio del proyecto de ley",
-          "organo": "Cámara de Diputados",
-          "fuente": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-32",
-          "tipo": "resultado"
-        },
-        {
-          "f": "2026-08-04",
-          "t": "Tratar el proyecto de ley que Extiende vigencia y aumenta cobertura de la ley N° 21.748 y modifica normas que indica, boletín N°18524-05, con urgencia calificada de discusión inmediata. Se recibió la exposición del Ministro de Hacienda, señor Jorge Quiroz Castro, y se acordó la votación del proyecto de ley para la próxima sesión",
-          "organo": "Cámara de Diputados",
-          "fuente": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-32",
-          "tipo": "resultado"
-        },
-        {
           "f": "2026-08-05",
           "t": "La Cámara de Diputados aprobó el proyecto en primer trámite y lo despachó al Senado",
           "organo": "Cámara de Diputados",
@@ -4846,24 +4846,24 @@
     "citaciones_pasadas_redundantes_descartadas": 0,
     "candidatos_antiguos_o_invalidos_descartados": 0,
     "logs": [
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-46: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-46: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-46",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-47: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-47: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-47",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-48: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-48: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-48",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-49: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-49: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-49",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-50: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-50: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-50",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-51: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-51: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-51",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-53: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-53: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-53",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-1: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-1: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-1",
-      "ERROR Cámara resultados https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-2: No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-2: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-2",
-      "ERROR Cámara tabla https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL: No se pudo leer https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL",
-      "ERROR Cámara votaciones: No se pudo leer https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx",
-      "ERROR Cámara sesiones: No se pudo leer https://www.camara.cl/legislacion/sesiones_sala/sesiones_sala.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/sesiones_sala/sesiones_sala.aspx",
-      "ERROR Senado citaciones https://www.senado.cl/actividad-legislativa/comisiones/citaciones: No se pudo leer https://www.senado.cl/actividad-legislativa/comisiones/citaciones: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.senado.cl/actividad-legislativa/comisiones/citaciones",
-      "ERROR Senado citaciones https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1: No se pudo leer https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
-      "ERROR Senado resultados https://www.senado.cl/actividad-legislativa/comisiones/resultados: No se pudo leer https://www.senado.cl/actividad-legislativa/comisiones/resultados: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.senado.cl/actividad-legislativa/comisiones/resultados",
-      "ERROR Senado tabla https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal: No se pudo leer https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
-      "ERROR Senado ultimos https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&etc=&mo=tramitacion: No se pudo leer https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&etc=&mo=tramitacion: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&etc=&mo=tramitacion",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-45 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-46 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-47 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-48 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-49 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-50 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-51 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-53 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-1 · residuos truncados limpiados: 0",
+      "Cámara resultados: 0 menciones · https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2027-2 · residuos truncados limpiados: 0",
+      "Cámara tabla: 0 menciones · https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL · residuos truncados limpiados: 0",
+      "Cámara votaciones: 10 menciones · 0 cambios",
+      "Senado citaciones: 0 menciones · https://www.senado.cl/actividad-legislativa/comisiones/citaciones",
+      "Senado citaciones: 0 menciones · https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+      "Senado resultados: 0 menciones · https://www.senado.cl/actividad-legislativa/comisiones/resultados",
+      "Senado tabla: 0 menciones · https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
+      "Senado ultimos: 0 menciones · https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&etc=&mo=tramitacion",
       "senado_citaciones_comisiones: OK · 1 página(s) · 0 evento(s)",
       "senado_votaciones_sala: OK · 1 página(s) · 0 evento(s)",
       "senado_sesiones_sala: OK · 1 página(s) · 0 evento(s)",
@@ -4968,106 +4968,106 @@
       "Senado ficha 18.524-05: 0 movimientos"
     ]
   },
-  "cambios_detectados": 3,
+  "cambios_detectados": 4,
   "paquete_actualizado": "2026-08-18T14:02:00-04:00",
   "proyectos_seguimiento_obligatorio": [
     "18.216-05",
     "18.524-05"
   ],
   "estado_fuentes": {
-    "generado": "2027-01-01T15:01:32-04:00",
+    "generado": "2027-01-01T18:22:36-04:00",
     "total_obligatorias": 13,
-    "ok": 5,
+    "ok": 13,
     "parcial": 0,
-    "error_o_no_revisada": 8,
+    "error_o_no_revisada": 0,
     "fuentes": {
       "camara_proyectos_ley": {
         "camara": "Cámara de Diputados",
         "nombre": "Proyectos de ley",
         "url": "https://www.camara.cl/legislacion/ProyectosDeLey/proyectos_ley.aspx",
         "modo": "web+datos-abiertos",
-        "estado": "error",
-        "revisado": "2027-01-01T14:51:44-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T17:42:16-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/legislacion/ProyectosDeLey/proyectos_ley.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/ProyectosDeLey/proyectos_ley.aspx"
+        "detalle": "Respuesta oficial leída (1656 bytes)"
       },
       "camara_citaciones_comisiones": {
         "camara": "Cámara de Diputados",
         "nombre": "Citaciones de comisiones",
         "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
         "modo": "web+semanas",
-        "estado": "error",
-        "revisado": "2027-01-01T14:51:46-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T17:42:23-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
+        "detalle": "Respuesta oficial leída (1653 bytes)"
       },
       "camara_resultados_comisiones": {
         "camara": "Cámara de Diputados",
         "nombre": "Resultados de comisiones",
         "url": "https://www.camara.cl/legislacion/comisiones/resultados_todos.aspx",
         "modo": "web+semanas",
-        "estado": "error",
-        "revisado": "2027-01-01T14:51:48-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T17:42:30-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/legislacion/comisiones/resultados_todos.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/resultados_todos.aspx"
+        "detalle": "Respuesta oficial leída (1653 bytes)"
       },
       "camara_tabla_semanal": {
         "camara": "Cámara de Diputados",
         "nombre": "Tabla semanal de Sala",
         "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL",
         "modo": "web",
-        "estado": "error",
-        "revisado": "2027-01-01T14:51:51-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T17:42:37-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL"
+        "detalle": "Respuesta oficial leída (1641 bytes)"
       },
       "senado_tabla_semanal": {
         "camara": "Senado",
         "nombre": "Tabla semanal de Sala",
         "url": "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
         "modo": "web",
-        "estado": "error",
-        "revisado": "2027-01-01T14:51:53-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T17:42:48-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal"
+        "detalle": "Respuesta oficial leída (1677 bytes)"
       },
       "camara_comisiones_permanentes": {
         "camara": "Cámara de Diputados",
         "nombre": "Comisiones permanentes",
         "url": "https://www.camara.cl/legislacion/comisiones/comisiones_permanentes.aspx#marca",
         "modo": "web+directorio",
-        "estado": "error",
-        "revisado": "2027-01-01T14:52:05-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T17:43:15-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/legislacion/comisiones/comisiones_permanentes.aspx#marca: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/comisiones/comisiones_permanentes.aspx#marca"
+        "detalle": "Directorio revisado; 0 página(s) de comisión accesibles"
       },
       "camara_votaciones_sala": {
         "camara": "Cámara de Diputados",
         "nombre": "Votaciones de Sala",
         "url": "https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx",
         "modo": "web+detalle",
-        "estado": "error",
-        "revisado": "2027-01-01T14:56:00-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T18:08:20-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/sala_sesiones/votaciones.aspx"
+        "detalle": "10 menciones analizadas"
       },
       "camara_sesiones_sala": {
         "camara": "Cámara de Diputados",
         "nombre": "Sesiones de Sala",
         "url": "https://www.camara.cl/legislacion/sesiones_sala/sesiones_sala.aspx",
         "modo": "web+detalle",
-        "estado": "error",
-        "revisado": "2027-01-01T14:56:02-04:00",
-        "paginas_revisadas": 0,
+        "estado": "ok",
+        "revisado": "2027-01-01T18:08:27-04:00",
+        "paginas_revisadas": 1,
         "eventos_relevantes": 0,
-        "detalle": "No se pudo leer https://www.camara.cl/legislacion/sesiones_sala/sesiones_sala.aspx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.camara.cl/legislacion/sesiones_sala/sesiones_sala.aspx"
+        "detalle": "Portada + 0 detalle(s)"
       },
       "senado_citaciones_comisiones": {
         "camara": "Senado",
@@ -5075,7 +5075,7 @@
         "url": "https://www.senado.cl/actividad-legislativa/comisiones/citaciones",
         "modo": "navegador+detalle",
         "estado": "ok",
-        "revisado": "2027-01-01T14:56:29-04:00",
+        "revisado": "2027-01-01T18:09:16-04:00",
         "paginas_revisadas": 1,
         "eventos_relevantes": 0,
         "detalle": "Página dinámica renderizada; 1 página(s) revisadas"
@@ -5086,7 +5086,7 @@
         "url": "https://www.senado.cl/actividad-legislativa/sala/votaciones",
         "modo": "navegador+detalle",
         "estado": "ok",
-        "revisado": "2027-01-01T14:56:45-04:00",
+        "revisado": "2027-01-01T18:09:32-04:00",
         "paginas_revisadas": 1,
         "eventos_relevantes": 0,
         "detalle": "Página dinámica renderizada; 1 página(s) revisadas"
@@ -5097,7 +5097,7 @@
         "url": "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/sesiones-de-sala",
         "modo": "navegador+detalle",
         "estado": "ok",
-        "revisado": "2027-01-01T14:57:01-04:00",
+        "revisado": "2027-01-01T18:09:47-04:00",
         "paginas_revisadas": 1,
         "eventos_relevantes": 0,
         "detalle": "Página dinámica renderizada; 1 página(s) revisadas"
@@ -5108,7 +5108,7 @@
         "url": "https://www.senado.cl/actividad-legislativa/comisiones/resultados",
         "modo": "navegador",
         "estado": "ok",
-        "revisado": "2027-01-01T14:57:36-04:00",
+        "revisado": "2027-01-01T18:10:23-04:00",
         "paginas_revisadas": 1,
         "eventos_relevantes": 0,
         "detalle": "0 fila(s) recientes; 0 ficha(s) leídas"
@@ -5119,7 +5119,7 @@
         "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/",
         "modo": "por-proyecto",
         "estado": "ok",
-        "revisado": "2027-01-01T15:01:31-04:00",
+        "revisado": "2027-01-01T18:22:35-04:00",
         "paginas_revisadas": 122,
         "eventos_relevantes": 0,
         "detalle": "Fichas revisadas; errores registrados: 0"
